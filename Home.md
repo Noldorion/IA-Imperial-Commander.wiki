@@ -15,5 +15,5 @@ Unless otherwise stated, normal Imperial Assault rules apply.
 # Acknowledgements
 Star Wars, the Star Wars logo, and all other logos, characters, artwork, stories, information, names, and other elements associated with it are the sole and exclusive property of Lucasfilm Limited. *Star Wars: Imperial Assault* and its expansions are © Fantasy Flight Publishing.
 
-*Imperial Commander* is a non-profit project, available free of charge. It is in no way affiliated with or endorsed by Lucasfilm Limited, Disney, Fantasy Flight Games or any of their subsidiaries, employees, or associates.
+**Imperial Commander** is a non-profit project, available free of charge. It is in no way affiliated with or endorsed by Lucasfilm Limited, Disney, Fantasy Flight Games or any of their subsidiaries, employees, or associates.
  
