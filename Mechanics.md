@@ -8,7 +8,7 @@ Medium|no change|no change|none
 Hard|x 1.3|starts at 2|Any time a regular group is deployed, it has a 15 % chance to be upgraded to an Elite group at no additional threat cost. (If the respective Elite group is still available.) 
 
 ### Creating deployment hands
-In XXX, deployment groups are grouped into tiers, depending on the threat cost (I: up to 5 points; II: 6-9 points, III: 10+ points). At the start of each mission, open groups are chosen based on the threat level of the mission
+In **Imperial Commander**, deployment groups are grouped into tiers, depending on the threat cost (I: up to 5 points; II: 6-9 points, III: 10+ points). At the start of each mission, open groups are chosen based on the threat level of the mission
 
 Threat Level|Tier I|Tier II|Tier III|Total
 ---|---|---|---|---
