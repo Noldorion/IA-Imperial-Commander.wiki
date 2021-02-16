@@ -8,7 +8,7 @@ Medium|no change|no change|none
 Hard|x 1.3|starts at 2|Any time a regular group is deployed, it has a 15 % chance to be upgraded to an Elite group at no additional threat cost. (If the respective Elite group is still available.) 
 
 ### Creating deployment hands
-In **Imperial Commander**, deployment groups are grouped into tiers, depending on the threat cost (I: up to 5 points; II: 6-9 points, III: 10+ points). At the start of each mission, open groups are chosen based on the threat level of the mission
+In **Imperial Commander**, deployment groups are grouped into tiers, depending on the threat cost (I: up to 5 points; II: 6-9 points, III: 10+ points). At the start of each mission, open groups are chosen based on the threat level of the mission.
 
 Threat Level|Tier I|Tier II|Tier III|Total
 ---|---|---|---|---
@@ -27,7 +27,6 @@ At the end of each round, the deployment behavior of the app is determined by si
 5-7|Reinforcements|- Increase threat by threat level<br>- Reinforce up to 2 groups<br>- Increase DM by 1
 8-10|Landing|- Increase threat by threat level<br>- Deploy up to 2 new groups<br>- "Fuzzy Deployment" (see below)<br>- Increase DM by 1
 11+|Onslaught|- Increase threat by threat level +2<br>- Reinforce up to 2 groups*<br>- Deploy as many groups as possible<br>- "Fuzzy Deployment" (see below)<br>- Set DM to -2
-
 
 ### Activation priority
 Deployment groups are separated into two levels of activation priorities. Most groups are priority 2. However, some groups are sorted into activation priority 1. These are usually groups that benefit from activating early on, like the ISB Infiltrators, or high-profile groups that are often priority targets for the Rebels, like massive groups or villains.
