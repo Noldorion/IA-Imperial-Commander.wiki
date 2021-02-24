@@ -26,7 +26,14 @@ At the end of each round, the deployment behavior of the app is determined by si
 -2-4|Calm|- Increase threat by threat level<br>- No deployment<br>- Increase DM by 2
 5-7|Reinforcements|- Increase threat by threat level<br>- Reinforce up to 2 groups<br>- Increase DM by 1
 8-10|Landing|- Increase threat by threat level<br>- Deploy up to 2 new groups<br>- "Fuzzy Deployment" (see below)<br>- Increase DM by 1
-11+|Onslaught|- Increase threat by threat level +2<br>- Reinforce up to 2 groups*<br>- Deploy as many groups as possible<br>- "Fuzzy Deployment" (see below)<br>- Set DM to -2
+11+|Onslaught|- Increase threat by threat level +2<br>- Reinforce up to 2 groups*<br>- Deploy as many groups as possible**<br>- "Fuzzy Deployment" (see below)<br>- Set DM to -2
+
+*Reinforcement costs are decreased by 1, to a minimum of 1.<br>
+**Deployment costs for are decreased by 1 for Tier II groups and 2 for Tier III groups.
+
+#### Fuzzy Deployment
+If the app chooses to deploy a Tier III (=expensive) group, but does not have enough threat by up to 3 points, it still deploys the unit and reduces threat to 0. This way, the deployment of expensive units does not hinge on a tiny amount of missing threat, but doesn’t simply make them cheaper.
+**Example:** The app chooses to deploy an AT-ST (threat cost 14). It can deploy it even if there is only 11, 12, or 13 threat left. 
 
 ### Activation priority
 Deployment groups are separated into two levels of activation priorities. Most groups are priority 2. However, some groups are sorted into activation priority 1. These are usually groups that benefit from activating early on, like the ISB Infiltrators, or high-profile groups that are often priority targets for the Rebels, like massive groups or villains.
