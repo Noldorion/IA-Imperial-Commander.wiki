@@ -15,7 +15,7 @@ Unless otherwise stated, normal Imperial Assault rules apply.
 # Acknowledgements
 Kudos to **RedJak** for creating and designing the original *RedJak’s Automated Imperial Variant*, to **frenchie746** for expanding it before me, and to **ilujito** for feedback and help on my expansion.
 
-Full credit goes also to Fantasy Flight Games for Imperial Assault and the **Legends of the Alliance** app, especially to **Tony Fanchi, Todd Michlitsch, Brandon Perdue, Jason Walden, Adam Baker** and **Molly Glover** for designing, developing, producing and editing the *Legends of the Alliance* app and its rulebook on which this variant is based.
+Full credit goes also to Fantasy Flight Games for Imperial Assault and the *Legends of the Alliance* app, especially to **Tony Fanchi, Todd Michlitsch, Brandon Perdue, Jason Walden, Adam Baker** and **Molly Glover** for designing, developing, producing and editing the *Legends of the Alliance* app and its rulebook on which this variant is based.
 
 Thank you for everything, people – you are awesome, and I am merely exploiting your work.
 
