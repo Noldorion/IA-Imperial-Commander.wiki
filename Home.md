@@ -13,7 +13,12 @@ Unless otherwise stated, normal Imperial Assault rules apply.
 **Imperial Commander** supports all expansions, Ally and Villain packs.
 
 # Acknowledgements
+Kudos to **RedJak** for creating and designing the original *RedJak’s Automated Imperial Variant*, to **frenchie746** for expanding it before me, and to **ilujito** for feedback and help on my expansion.
+
+Full credit goes also to Fantasy Flight Games for Imperial Assault and the **Legends of the Alliance** app, especially to **Tony Fanchi, Todd Michlitsch, Brandon Perdue, Jason Walden, Adam Baker** and **Molly Glover** for designing, developing, producing and editing the *Legends of the Alliance* app and its rulebook on which this variant is based.
+
+Thank you for everything, people – you are awesome, and I am merely exploiting your work.
+
 Star Wars, the Star Wars logo, and all other logos, characters, artwork, stories, information, names, and other elements associated with it are the sole and exclusive property of Lucasfilm Limited. *Star Wars: Imperial Assault* and its expansions are © Fantasy Flight Publishing.
 
 **Imperial Commander** is a non-profit project, available free of charge. It is in no way affiliated with or endorsed by Lucasfilm Limited, Disney, Fantasy Flight Games or any of their subsidiaries, employees, or associates.
- 
