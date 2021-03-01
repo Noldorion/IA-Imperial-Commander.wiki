@@ -44,4 +44,4 @@ Deployment groups are separated into two levels of activation priorities. Most g
 Activation is decided randomly by the app. However, if there are both priority 1 and priority 2 groups present, the app has a 70 % chance to activate a non-exhausted priority 1 group instead of a priority 2 group - enough to ensure that they often act first, but not enough to make it certain.
 
 ### Events
-At the end of each round, there's a 1-in-6 chance that a random event will be displayed. There are 26 events in total. Of those, 5 are beneficial to the Rebels, while 21 are beneficial to the Imperials. There's a hard limit to make sure that even with bad luck with the random number generator, no more than 2-3 events will happen during a single mission.
+At the end of each round, there's a 1-in-6 chance that a random event will be displayed. There are 26 events in total. Of those, 5 are beneficial to the Rebels, while 21 are beneficial to the Imperials. There's a hard limit to make sure that even with bad luck with the random number generator, no more than 3 events will happen during a single mission.
