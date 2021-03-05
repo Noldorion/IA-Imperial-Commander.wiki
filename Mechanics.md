@@ -21,6 +21,8 @@ Threat Level|Tier I|Tier II|Tier III|Total
 5|1|2|2|5
 6+|1|2|2|5
 
+Earned villains have a 50 % chance of being added to the deployment hand. This is to make sure there is a realistic chance of them showing up. If they are added, they are added as additional cards, not as replacements. 
+
 ### Deployment events
 At the end of each round, the deployment behavior of the app is determined by simulating a 2D6 roll. The **Deployment Modifier** (DM) is then applied to that roll. It starts each mission at 0 (2 if Hard mode is chosen) and increases based on the deployment event rolled.
 
