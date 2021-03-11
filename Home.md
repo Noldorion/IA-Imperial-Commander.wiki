@@ -14,10 +14,11 @@ Unless otherwise stated, normal Imperial Assault rules apply.
 
 **Imperial Commander** supports all expansions, Ally and Villain packs.
 
-# Downloading and Starting the App
-Go to https://github.com/GlowPuff/ImperialCommander/releases and download the latest **Imperial Commander** release.
-
-When visiting the Releases page, click the **Assets (3)** dropdown. You only need to download BUILD.zip from the list. Unzip this to any location and double-click **Imperial Commander.exe** to start the app.
+# Downloads
+* **[Windows](https://github.com/GlowPuff/ImperialCommander/releases)** - Click on **Assets** and download **BUILD.zip**, extract to any folder, then double-click **Imperial Commander.exe** to start the app.<br>
+* **[Android](https://github.com/GlowPuff/ImperialCommander/releases)** - Click on **Assets** and download **ImperialCommander.apk**. Install via a file manager and allow the installation of apps from unknown sources.<br>
+* **[MacOS](https://drive.google.com/file/d/15DncIpOx7rZBtS8d9rGrnKQTDDobHE66/view?usp=sharing)**<br>
+* **[Linux](https://drive.google.com/file/d/12GyPreL6v_ezBgWlmmSa9kam8DsEQW-f/view?usp=sharing)** - If you are having issues, right-click **File** --> **Permissions** --> **Program** and check **Allow this file to run as a program**.<br>
 
 # Acknowledgements
 Kudos to **RedJak** for creating and designing the original *RedJak’s Automated Imperial Variant*, to **frenchie746** for expanding it before me, and to **ilujito** for feedback and help on my expansion.
