@@ -1,7 +1,7 @@
 This section of the documentation is not necessary to use **Imperial Commander**. It provides you with insight into how the app handles threat, deployment, activation, and events. If you just want to play, simply ignore this.
 
 ### The Debug Window
-At any time during play, hit [Esc] to display the debug window. Here you can see the current threat, the deployment modifier, and the deployment hand.
+At any time during play, hit [Esc] or click / tap the debug window button at the bottom to display the debug window. Here you can see the current threat, the deployment modifier, and the deployment hand.
 
 ### Difficulty settings
 Difficulty|Threat increase|Deployment Modifier|Special
