@@ -1,5 +1,15 @@
 This section of the documentation is not necessary to use **Imperial Commander**. It provides you with insight into how the app handles threat, deployment, activation, and events. If you just want to play, simply ignore this.
 
+- [The Debug Window](#the-debug-window)
+- [Difficulty settings](#difficulty-settings)
+- [Creating deployment hands](#creating-deployment-hands)
+- [Deployment events](#deployment-events)
+  * [Fuzzy Deployment](#fuzzy-deployment)
+- [Activation priority](#activation-priority)
+- [Events](#events)
+- [Cost changes](#cost-changes)
+- [Adaptive Difficulty](#adaptive-difficulty)
+
 ### The Debug Window
 At any time during play, hit [Esc] or click / tap the debug window button at the bottom to display the debug window. Here you can see the current threat, the deployment modifier, and the deployment hand.
 
@@ -46,4 +56,42 @@ Deployment groups are separated into two levels of activation priorities. Most g
 Activation is decided randomly by the app. However, if there are both priority 1 and priority 2 groups present, the app has a 70 % chance to activate a non-exhausted priority 1 group instead of a priority 2 group - enough to ensure that they often act first, but not enough to make it certain.
 
 ### Events
-At the end of each round, there's a 1-in-6 chance that a random event will be displayed. There are 26 events in total. Of those, 5 are beneficial to the Rebels, while 21 are beneficial to the Imperials. There's a hard limit to make sure that even with bad luck with the random number generator, no more than 3 events will happen during a single mission.
+At the end of each round, there's a 1-in-4 chance that a random event will be displayed. There are 27 events in total. Of those, 5 are beneficial to the Rebels, while 22 are beneficial to the Imperials. There's a hard limit to make sure that even with bad luck with the random number generator, no more than 3 events will happen during a single mission.
+
+### Cost changes
+Some enemy groups have had their threat cost changed.
+Group|Original cost|New cost
+---|---|---
+AT-ST|14|11
+Boba Fett|13|10
+Chewbacca|15|12
+Darth Vader|18|13
+Dengar|7|6
+Elite-Web Engineer|6|5
+Elite-Web Engineer Elite|8|7
+General Sorin|8|5
+General Weiss|16|12
+Han Solo|12|9
+Hired Gun Elite|6/3|5/3
+HK Assassin Droid|8/4|8/3
+HK Assassin Droid Elite|11/6|10/5
+IG-88|12|10
+ISB Infiltrator|5/3|5/2
+ISB Infiltrator Elite|7/4|7/3
+Kayn Somos|10|8
+Leia Organa|8|7
+Luke Skywalker (Hero)|10|7
+Royal Guard Champion|15|11
+SC-2M Repulsor Tank|10|8
+Sentry Droid Elite|10/5|9/5
+Stormtrooper Elite|9/3|8/3
+The Grand Inquisitor|9|8
+Wing Guard|6/2|5/2
+Wing Guard Elite|9/3|8/3
+
+### Adaptive Difficulty
+When Adaptive Difficulty is switched on, Fame, threat reimbursement and Awards are calculated as follows:
+
+* Defeating a group gives the players **Fame** equal to the group's threat cost (original cost, not changed cost).
+* Defeating a group increases threat by **half** the group's threat cost, rounded up or down depending on the group (changed cost, not original cost).
+* For each 12 Fame gained, the players gain 1 **Award**.
