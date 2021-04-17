@@ -19,6 +19,7 @@ Unless otherwise stated, normal Imperial Assault rules apply.
 * **[Android](https://github.com/GlowPuff/ImperialCommander/releases/latest)** - Click on **Assets** and download **ImperialCommander.apk**. Install via a file manager and allow the installation of apps from unknown sources.<br>
 * **[MacOS](https://drive.google.com/file/d/15DncIpOx7rZBtS8d9rGrnKQTDDobHE66/view?usp=sharing)**<br>
 * **[Linux](https://drive.google.com/file/d/12GyPreL6v_ezBgWlmmSa9kam8DsEQW-f/view?usp=sharing)** - If you are having issues, right-click **File** --> **Permissions** --> **Program** and check **Allow this file to run as a program**.<br>
+* **[iOS](https://boardgamegeek.com/thread/2611941/article/37512685#37512685)** - Needs to be side-loaded, see the linked posting
 
 # Acknowledgements
 Kudos to **RedJak** for creating and designing the original *RedJak’s Automated Imperial Variant*, to **frenchie746** for expanding it before me, and to **ilujito** for feedback and help on my expansion.
