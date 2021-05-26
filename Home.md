@@ -5,6 +5,8 @@ To use **Imperial Commander**, you need a physical copy of the core game as well
 
 ### Is something unclear? Maybe you can find the answer in the [FAQ](https://github.com/Noldorion/IA-Imperial-Commander/wiki/7.-FAQ) or the [Tips and Tricks](https://github.com/Noldorion/IA-Imperial-Commander/wiki/8.-Tips-and-Tricks)!
 
+### [YouTube Tutorial Videos](https://www.youtube.com/channel/UC8mzMnsLZPgzQW2X2EkCR-Q)
+
 # Overview
 When using **Imperial Commander**, you start by selecting a couple of options, like the threat level, starting and reserved groups, heroes used, and owned expansions. From those options, **Imperial Commander** creates the deployment hand and handles Imperial activations, threat management, and deployment/reinforcement. Rebel players use the campaign books to set up the map and trigger the events, and refer to the app for instructions of what the Imperial groups do during their activations.
 
