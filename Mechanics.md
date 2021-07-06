@@ -59,7 +59,7 @@ Activation is decided randomly by the app. However, if there are both priority 1
 At the end of each round, there's a 1-in-4 chance that a random event will be displayed. There are 27 events in total. Of those, 5 are beneficial to the Rebels, while 22 are beneficial to the Imperials. There's a hard limit to make sure that even with bad luck with the random number generator, no more than 3 events will happen during a single mission.
 
 ### Cost changes
-Some enemy groups have had their threat cost changed.
+Some groups have had their threat cost changed.
 Group|Original cost|New cost
 ---|---|---
 AT-ST|14|11
