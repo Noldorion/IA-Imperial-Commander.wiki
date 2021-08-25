@@ -38,3 +38,5 @@ Original concept by Noldorion. Realization, implementation, coding and design by
 
 # Translations
 A **Polish** translation of the Instructions can be downloaded as PDF <a href="https://raw.githubusercontent.com/Noldorion/IA-Imperial-Commander/master/Documentation/Imperial%20Commander%20PL.pdf">here</a>.
+
+**Imperial Commander** itself is available in multiple languages. If you want to help translate it, just open an issue in the repository or contact <a href="https://boardgamegeek.com/user/Noldorion">Noldorion</a> on BGG to let us know.
