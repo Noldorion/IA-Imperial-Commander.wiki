@@ -60,6 +60,7 @@ At the end of each round, there's a 1-in-4 chance that a random event will be di
 
 ### Cost changes
 Some groups have had their threat cost changed.
+
 Group|Original cost|New cost
 ---|---|---
 AT-ST|14|11
