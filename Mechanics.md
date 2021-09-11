@@ -40,7 +40,7 @@ At the end of each round, the deployment behavior of the app is determined by si
 ---|---|---
 -2-4|Calm|- Increase threat by threat level<br>- No deployment<br>- Increase DM by 2
 5-7|Reinforcements|- Increase threat by threat level<br>- Reinforce up to 2 groups<br>- Increase DM by 1
-8-10|Landing|- Increase threat by threat level<br>- Deploy up to 2 new groups<br>- "Fuzzy Deployment" (see below)<br>- Increase DM by 1
+8-10|Landing|- Increase threat by threat level +1<br>- Deploy up to 2 new groups<br>- "Fuzzy Deployment" (see below)<br>- Increase DM by 1
 11+|Onslaught|- Increase threat by threat level +2<br>- Reinforce up to 2 groups*<br>- Deploy as many groups as possible**<br>- "Fuzzy Deployment" (see below)<br>- Set DM to -2
 
 *Reinforcement costs are decreased by 1, to a minimum of 1.<br>
