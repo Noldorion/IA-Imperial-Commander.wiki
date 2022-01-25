@@ -19,7 +19,7 @@ Unless otherwise stated, normal Imperial Assault rules apply.
 # Downloads
 * **[Windows](https://github.com/GlowPuff/ImperialCommander/releases/latest)** - Click on **Assets** and download **BUILD.zip**, extract to any folder, then double-click **Imperial Commander.exe** to start the app.<br>
 * **[Android](https://github.com/GlowPuff/ImperialCommander/releases/latest)** - Click on **Assets** and download **ImperialCommander.apk**. Install via a file manager and allow the installation of apps from unknown sources.<br>
-* **[MacOS](https://drive.google.com/file/d/15DncIpOx7rZBtS8d9rGrnKQTDDobHE66/view?usp=sharing)**<br>
+* **[MacOS](https://github.com/GlowPuff/ImperialCommander/releases/latest)** - Click on **Assets** and download **MacOS.zip**.<br>
 * **[Linux](https://drive.google.com/file/d/12GyPreL6v_ezBgWlmmSa9kam8DsEQW-f/view?usp=sharing)** - If you are having issues, right-click **File** --> **Permissions** --> **Program** and check **Allow this file to run as a program**.<br>
 * **[iOS](https://boardgamegeek.com/thread/2611941/article/37512685#37512685)** - Needs to be side-loaded, see the linked posting
 
