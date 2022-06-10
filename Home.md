@@ -11,11 +11,11 @@ To use **Imperial Commander**, you need a physical copy of the core game as well
 
 ## Game Modes
 
-### Classic
-"Classic" mode is the mode that Imperial Commander initially started with. In classic mode, the app takes over threat management, deployment, and activation of Imperial figures, but leaves the rest of the game to the players. Players use the campaign guide to set up missions, handle events, and advance the story. "Classic" mode offers a wealth of options to tailor the experience to the players' liking, like manipulating threat and deployment, mission settings, and so on. The downside is that it is a lot more administration work. "Classic" mode features all published missions.
-
 ### Saga
 "Saga" mode was introduced in Imperial Commander 2. Inspired by Fantasy Flight Games' official *Legends of the Alliance* app, "Saga" mode allows players to experience the official, printed campaigns in a way very close to the official app. The app takes over the role of a "game master", providing interactive maps, handles events, narration, and the behavior of Imperial groups. It is a much more streamlined experience that aims to eliminate the need for the campaign guides. "Saga" mode features all missions from the Core Game, Twin Shadows, and Heart of the Empire, with the remaining missions to follow.
+
+### Classic
+"Classic" mode is the mode that Imperial Commander initially started with. In classic mode, the app takes over threat management, deployment, and activation of Imperial figures, but leaves the rest of the game to the players. Players use the campaign guide to set up missions, handle events, and advance the story. "Classic" mode offers a wealth of options to tailor the experience to the players' liking, like manipulating threat and deployment, mission settings, and so on. The downside is that it is a lot more administration work. "Classic" mode features all published missions.
 
 ### The Imperial Commander Editor
 The Imperial Commander Editor (ICE) was also introduced with Imperial Commander 2. It is a tool that allows creators to create their own custom missions for "Saga" mode. It is an easy-to-use, but powerful tool that aims to give players all the freedoms they need to create their own epic STAR WARS adventures.
