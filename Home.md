@@ -28,6 +28,13 @@ The Imperial Commander Editor (ICE) was also introduced with Imperial Commander 
 
 **MacOS / Linux NOTES:** see the NOTE.txt included inside the zip file.
 
+# Custom Mission Downloads
+The official missions are directly implemented in the app. Custom-made missions can be dropped in the Imperial Commander Google Drive:
+
+[Imperial Commander 2 Google Drive](https://drive.google.com/drive/folders/1TpJqtuY-zOL1hMSDbz6ZxengdB6hOKef?usp=sharing)
+
+Here you can also download the official mission JSONs in case you want to tinker with them, any official missions done but not yet implemented in the app, and modification of missions like Calhanol's [No Defeat Timer](https://boardgamegeek.com/thread/2901586/no-defeat-timer-variant-missions-imperial-commande) mod that eliminates the round limit.
+
 # Acknowledgements
 Kudos to **RedJak** for creating and designing the original *RedJak’s Automated Imperial Variant* that inspired the creation of this app, to **frenchie746** for expanding it before me, and to **ilujito** for feedback and help on my expansion.
 
